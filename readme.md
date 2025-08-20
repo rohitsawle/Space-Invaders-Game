@@ -1,0 +1,1 @@
+This Game is design using the concept of my childhood Space Invaders Game. I Here use HTML 5 for canvas, CSS for basic designing and Javascript for Event Handling and Canvas game designing.
